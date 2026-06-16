@@ -148,7 +148,7 @@ env: |
   - name: TRANSFORMER_PRODUCER_SERVICE_INDEX_V2_TOPIC
     value: "transformer-producer-service-index-v2-topic"
   - name: REFERRAL_SERVICE_CHECKLIST_NAME
-    value: "SMCMozambique.REFERRAL.HEALTH_FACILITY_SUPERVISOR"
+    value: "SMCTogo.REFERRAL.HEALTH_FACILITY_SUPERVISOR"
   - name: TRANSFORMER_CONSUMER_BULK_CREATE_STOCK_TOPIC
     value: "save-stock-topic"
   - name: TRANSFORMER_CONSUMER_BULK_UPDATE_STOCK_TOPIC
@@ -225,7 +225,7 @@ env: |
   - name: TRANSFORMER_PRODUCER_HFREFERRAL_SERVICE_INDEX_TOPIC
     value: transformer-producer-hfreferral-service-index-topic
   - name: HFREFERRAL_FEVER_SERVICE_CHECKLIST_NAME
-    value: SMCMozambique.HF_RF_FEVER.HEALTH_FACILITY_SUPERVISOR
+    value: SMCTogo.HF_RF_FEVER.HEALTH_FACILITY_SUPERVISOR
   - name: TRANSFORMER_PRODUCER_FINANCE_CHECKLIST_INDEX_V1_TOPIC
     value: "transformer-producer-finance-checklist-index-v1-topic"
   - name: FINANCE_CHECKLIST_INDEX_CHECKLIST_NAMES
@@ -310,4 +310,4 @@ env: |
   - name: EGOV_PROGRAM_MANDATE_DIVIDING_FACTOR
     value: "1.8"
   - name: EGOV_LOCALIZATION_LOCALE_CODE
-    value: pt_MZ
+    value: fr_TG
