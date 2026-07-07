@@ -579,12 +579,14 @@ elasticsearch-data:
       - diskName: "es-data-v1-2"  ## add diskName
         diskURI: "/subscriptions/19026fcf-0fbf-4161-b372-03030cfe66fb/resourceGroups/MC_azure-togo-prod_azure-togo-prod_southafricanorth/providers/Microsoft.Compute/disks/es-data-2"## Azure diskURI
 
-  esJavaOpts: "-Xmx3g -Xms3g"
+  esJavaOpts: "-Xmx5g -Xms5g"
   resources:
     requests:
-      memory: "4Gi"
+      cpu: "1000m"
+      memory: "8Gi"
     limits:
-      memory: "4Gi"
+      cpu: "1200m"
+      memory: "10Gi"
 
 elasticsearch-master:
   namespace: es-cluster-v8
@@ -601,12 +603,14 @@ elasticsearch-master:
       - diskName: "es-master-2"  ## add diskName
         diskURI: "/subscriptions/19026fcf-0fbf-4161-b372-03030cfe66fb/resourceGroups/MC_azure-togo-prod_azure-togo-prod_southafricanorth/providers/Microsoft.Compute/disks/es-master-2"## Azure diskURI
 
-  esJavaOpts: "-Xmx448m -Xms448m"
+  esJavaOpts: "-Xmx2560m -Xms2560m"
   resources:
     requests:
-      memory: "896Mi"
+      cpu: "400m"
+      memory: "4Gi"
     limits:
-      memory: "896Mi"
+      cpu: "500m"
+      memory: "4.5Gi"
 
 es-curator:
   schedule: "45 18 * * *"
