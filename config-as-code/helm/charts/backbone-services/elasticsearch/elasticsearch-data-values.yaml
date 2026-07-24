@@ -11,6 +11,9 @@ image:
 clusterName: "elasticsearch"
 nodeGroup: "data"
 
+keystore:
+  - secretName: es-azure-keystore
+
 # The service that non master groups will try to connect to when joining the cluster
 # This should be set to clusterName + "-" + nodeGroup for your master group
 masterService: "elasticsearch-master"
@@ -287,8 +290,6 @@ lifecycle: {}
 
 sysctlInitContainer:
   enabled: true
-
-keystore: []
 
 # Deprecated
 # please use the above podSecurityContext.fsGroup instead
