@@ -39,6 +39,7 @@ resource "azurerm_kubernetes_cluster_node_pool" "np" {
   vm_size               = "${var.vm_size}"
   node_count            = 1
   vnet_subnet_id = "${var.subnet_id_new}"
+  orchestrator_version = "${var.kubernetes_version}"
 
   tags = {
     Environment = "${var.environment}"

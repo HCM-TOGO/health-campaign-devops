@@ -128,8 +128,8 @@ module "postgres-db" {
   source                    = "../modules/db/azure"
   resource_group            = var.resource_group
   location                  = var.location
-  sku_tier                  = "B_Standard_B8ms"
-  storage_mb                = "65536"
+  sku_tier                  = "GP_Standard_D8ds_v5"
+  storage_mb                = "131072"
   backup_retention_days     = "7"
   administrator_login       = var.db_user
   administrator_password    = var.db_password
@@ -158,6 +158,6 @@ module "es-data" {
   location = "${var.location}"
   resource_group = "${module.kubernetes.node_resource_group}"
   storage_sku = "Premium_LRS"
-  disk_size_gb = "100"
+  disk_size_gb = "125"
 
 }
