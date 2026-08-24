@@ -39,7 +39,7 @@ modules:
       - egovio/egov-workflow-v2:2.9.1-80b58dc788-15
 #      - egovio/report:v1.3.4-96b24b0d72-16
       - egovio/egov-document-uploader:v1.1.0-75d461a4d2-4
-      - egovio/service-request:service-additional-field-8875f8366d-36
+      - egovio/service-request:togo-service-request-83071cd
       - egovio/health-pgr-services:v1.1.7-1aedebd159-7
       - egovio/playground:1.0
       - egovio/audit-service:DIGIT-2.9-LTS-07f47790b8-12
@@ -96,5 +96,5 @@ modules:
     services:
       - egovio/project-factory:boundary-fix-09504fa0b0-299
       - egovio/workbench-ui:console-82f25b2bca-655
-      - egovio/service-request:service-additional-field-8875f8366d-36
+      - egovio/service-request:togo-service-request-83071cd
       
