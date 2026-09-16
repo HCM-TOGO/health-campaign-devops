@@ -716,7 +716,7 @@ prometheus:
         accessModes: ["ReadWriteOnce"]
         resources:
           requests:
-            storage: 80Gi
+            storage: 120Gi
   alertmanager:
     enabled: true
   externalLabels:
