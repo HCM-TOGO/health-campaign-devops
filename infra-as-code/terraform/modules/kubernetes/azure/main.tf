@@ -4,6 +4,9 @@ resource "azurerm_kubernetes_cluster" "aks" {
   resource_group_name = "${var.resource_group}"
   dns_prefix          = "${var.name}"
   kubernetes_version  = "${var.kubernetes_version}"
+  workload_identity_enabled = var.workload_identity_enabled
+  oidc_issuer_enabled       = var.oidc_issuer_enabled
+  azure_policy_enabled      = var.azure_policy_enabled
 
   default_node_pool {
     name       = "default"
@@ -37,7 +40,7 @@ resource "azurerm_kubernetes_cluster_node_pool" "np" {
   name                  = "togoprod"
   kubernetes_cluster_id = azurerm_kubernetes_cluster.aks.id
   vm_size               = "${var.vm_size}"
-  node_count            = 1
+  node_count            = var.np_node_count
   vnet_subnet_id = "${var.subnet_id_new}"
   orchestrator_version = "${var.kubernetes_version}"
 

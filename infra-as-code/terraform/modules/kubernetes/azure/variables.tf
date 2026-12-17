@@ -11,3 +11,17 @@ variable "network_security_group_id"{}
 variable "subnet_id"{}
 variable "subnet_id_new"{}
 variable "kubernetes_version" {}
+variable "np_node_count" {
+  default = 1
+}
+variable "oidc_issuer_enabled" {
+  default = null
+}
+
+variable "workload_identity_enabled" {
+  default = null
+}
+
+variable "azure_policy_enabled" {
+  default = null
+}

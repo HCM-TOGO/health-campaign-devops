@@ -20,7 +20,7 @@ variable "db_user" {
 variable "db_password"{}
 
 variable "kubernetes_version"{
-  default = "1.34"
+  default = "1.34.9"
 }
 variable "subscription_id" {
   description = "The Subscription ID for Azure"
